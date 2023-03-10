@@ -17,4 +17,4 @@ E:/Git/Abrams2022-Template2D/...
 
 3. Follow the instructions in the template's [README](https://github.com/cugone/Abrams2022-Template2D/blob/master/README.md) to rename the template to your game.
 
-If you do not want to create a repo-tracked game, you can just clone Abrams2019-Template2D directly. Make sure to copy/paste the repo folder into the correct location.
+If you do not want to create a repo-tracked game, you can just clone Abrams2022-Template2D directly. Make sure to copy/paste the repo folder into the correct location.
