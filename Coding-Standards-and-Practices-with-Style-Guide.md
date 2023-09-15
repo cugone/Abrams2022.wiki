@@ -264,3 +264,11 @@ The keyword `volatile` **shall not** be used as a thread-safe construct.
 
 **Rationale:** Replaced by `std::atomic` and the various critical section lock types.
 
+#### Rule 27)
+The `std::views` library **will not** be used. It is broken and as of C++23 has not been fixed.
+
+**Rationale:** See Nico Josuttis' [talk](https://www.youtube.com/watch?v=qv29fo9sUjY) at ACCU 2023
+
+**Exceptions:**
+- views **shall not** be reused. Create new ones for each view.
+- `std::view::filter` **shall not** be used. It is fundamentally broken.
