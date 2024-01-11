@@ -267,7 +267,10 @@ The keyword `volatile` **shall not** be used as a thread-safe construct.
 #### Rule 27)
 The `std::views` library **shall not** be used. It is broken and as of C++23 has not been fixed.
 
-**Rationale:** See Nico Josuttis' talks at [Meeting CPP 2022](https://www.youtube.com/watch?v=O8HndvYNvQ4) and [ACCU 2023](https://www.youtube.com/watch?v=qv29fo9sUjY)
+**Rationale:** See the various talks by Nico Josuttis':
+- [Meeting CPP 2022](https://www.youtube.com/watch?v=O8HndvYNvQ4)
+- [ACCU 2023](https://www.youtube.com/watch?v=qv29fo9sUjY)
+- [CppCon 2023](https://www.youtube.com/watch?v=26aW6aBVpk0)
 
 **Exceptions:**
 - None. Zero. If you use `std::views` your pull request will be rejected.
