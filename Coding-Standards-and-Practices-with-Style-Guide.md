@@ -245,13 +245,17 @@ Using the header is the cause of many problems in code:
 
 ### Macros
 #### Rule 24)
-Macros **should not** be used.
+Macros used for anything other than compile-time switches **will not** be used.
+
+**Rationale:**
+- Macros are direct text replacement during the preprocessor phase and are inheriently unsafe.
+- Macros have no type and have no type-checking safety facilities.
+- Macros as constant variables is superceeded by [`constexpr`](https://en.cppreference.com/w/cpp/language/constexpr).
+- `__LINE__` and `__FILE__` have been superceeded by [`std::source_location`](https://en.cppreference.com/w/cpp/utility/source_location).
 
 **Exceptions:**
-- Token pasting with `__LINE__` and `__FILE__` **may** be required.
-
-**Note:**
-The exception to this rule is deprecated as of the full adoption of C++20 and will be removed when Visual Studio 2022 enters public release.
+- Compile-time build switches are a legitimate use.
+- Third-party code may require limited, focused, use such as Game Engines, Trace debuggers, or code profilers.
 
 ### Miscellaneous
 #### Rule 25)
