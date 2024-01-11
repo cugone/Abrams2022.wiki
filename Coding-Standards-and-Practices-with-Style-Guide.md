@@ -271,6 +271,3 @@ The `std::views` library **shall not** be used. It is broken and as of C++23 has
 - [Meeting CPP 2022](https://www.youtube.com/watch?v=O8HndvYNvQ4)
 - [ACCU 2023](https://www.youtube.com/watch?v=qv29fo9sUjY)
 - [CppCon 2023](https://www.youtube.com/watch?v=26aW6aBVpk0)
-
-**Exceptions:**
-- None. Zero. If you use `std::views` your pull request will be rejected.
